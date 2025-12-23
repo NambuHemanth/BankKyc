@@ -1,0 +1,9 @@
+RequirementID,Description,DesignRef,CodeRef,TestID
+FR-01,JWT/OAuth Login,architecture.md,app.py:login_view,TC01
+FR-02,Secure Uploads,architecture.md,kyc_app/storage.py,TC02,TC03
+FR-03,OCR & Cleanup,data_model.md,kyc_app/ocr.py,TC04
+FR-04,Compliance Summary,architecture.md,kyc_app/compliance.py,TC05
+FR-05,AI Checks,architecture.md,kyc_app/ai.py,TC06
+FR-06,Status Dashboard,wireframes.md,app.py:dashboard_view,TC07
+FR-07,Audit Trail,data_model.md,kyc_app/models.py,TC02
+FR-08,PII Redaction,architecture.md,kyc_app/security.py,TC05,TC06

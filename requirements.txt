@@ -1,0 +1,7 @@
+streamlit
+sqlalchemy
+pillow
+pytesseract
+pdf2image
+pycryptodome
+python-dotenv

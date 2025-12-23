@@ -1,0 +1,9 @@
+TestID,Feature,Preconditions,Steps,Expected,Priority
+TC01,Login,User exists,Enter email+password; Click Login,Success; session set,High
+TC02,Upload ID Proof,Login,Upload JPG image,Stored encrypted; audit log entry,High
+TC03,Upload Invalid Type,Login,Upload EXE file,Rejected; no storage,High
+TC04,OCR Clean,Doc uploaded,Open Analysis,OCR cleaned; noise removed,Medium
+TC05,Compliance Summary,Doc uploaded,Open Analysis,Masked identifiers; parsed fields,High
+TC06,AI Analysis,Doc uploaded,Click button,Checklist; no raw PII echoed,Medium
+TC07,Dashboard Status,Docs uploaded,Open Dashboard,Progress reflects status,Medium
+TC08,Export Report,Login,Click export,CSV downloads; no raw PII,Medium
